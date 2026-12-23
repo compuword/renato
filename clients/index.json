@@ -1,120 +1,122 @@
 {
  "format": 1,
+ "version": "2.3",
+ "notes": "Junta a 1.6.1 com as vers\u00f5es novas do Blue Rose Client 2.3.\n\n### Mais vers\u00f5es do Minecraft\n- Agora s\u00e3o **22 vers\u00f5es**: 1.8.9, 1.9.4, 1.10.2, 1.11.2, 1.12.2, 1.13.2, 1.14.4, 1.15.2, 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.1, 1.20.6, 1.21.1, 1.21.4, 1.21.8, 1.21.11, 26.1, 26.2, 26.3 e 26.4.\n- A 1.8.9 tem duas op\u00e7\u00f5es: **Cl\u00e1ssico** (o de sempre) e **Blue Rose 2 (beta)**, com os m\u00f3dulos novos.\n\n### Tela de atualiza\u00e7\u00e3o\n- Quando sai uma vers\u00e3o nova, o launcher mostra uma **tela com as novidades**, o tamanho, o progresso e as vers\u00f5es que v\u00e3o mudar.\n- Procura atualiza\u00e7\u00e3o ao abrir e **a cada 30 minutos**, e avisa perto do rel\u00f3gio se estiver em segundo plano.\n- Bot\u00e3o **Procurar atualiza\u00e7\u00f5es** nos Ajustes.\n- O Blue Rose Client atualiza sem reinstalar nem reiniciar o launcher.\n\n### M\u00f3dulos novos do client\n- Timers de Gerador, Estat\u00edsticas de Bed Wars, Cooldowns, Estat\u00edsticas de PvP, Cron\u00f4metro, Auto Texto, Prote\u00e7\u00e3o de Drop, Nick Hider, Reconectar, Vis\u00e3o de Combate e Notifica\u00e7\u00f5es.\n- A **Mira** nova, com editor, vale para todas as vers\u00f5es.\n\n### Mais personaliza\u00e7\u00e3o nas vers\u00f5es novas\n- **Tab Editor**: cores do cabe\u00e7alho, da lista, das linhas e do rodap\u00e9, esconder cabe\u00e7alho e rodap\u00e9, voc\u00ea no topo, destacar o seu nome e ping em n\u00famero.\n- **Chat Tweaks**: cor e opacidade do fundo, tempo na tela, hist\u00f3rico maior e manter o chat ao sair do servidor.\n- **Weather Changer**: op\u00e7\u00e3o de neve em qualquer lugar.\n- **Vis\u00e3o de Combate**: m\u00e3o parada ao andar.\n- **Toggle Sprint**: desligar a corrida com dois toques no W.\n\n### Corre\u00e7\u00f5es\n- **Time Changer** agora muda o c\u00e9u em todas as vers\u00f5es (antes, das vers\u00f5es novas, s\u00f3 funcionava na 1.21.11).\n- **Sound Tweaks** funciona da 1.19 em diante.\n- **Block Overlay** e **Hitboxes**: espessura e \"ver atrav\u00e9s de outros blocos\" funcionam da 1.15 \u00e0 1.21.8, e o Block Overlay aparece na 1.13.\n- **Titles**: a op\u00e7\u00e3o de tamanho funciona, e d\u00e1 para esconder s\u00f3 o t\u00edtulo ou s\u00f3 o subt\u00edtulo.\n- **Blocos por segundo** conta da 1.8.9 \u00e0 1.13.2.\n- **Boss Bar** come\u00e7a no centro da tela, como no jogo.\n- O **panorama** do menu aparece em todas as vers\u00f5es.\n- Da 1.9.4 \u00e0 1.20.1, o menu do Blue Rose aparece j\u00e1 ao abrir o jogo.\n- **Freelook** gira a c\u00e2mera da 1.14 \u00e0 1.21.1 e tem o eixo vertical certo da 1.13.2 para cima.\n- Fog Customizer antes da 1.21.6 e Invent\u00e1rio Limpo da 1.20.5 \u00e0 1.21.8.\n- FOV Changer funciona mesmo com os \"Efeitos de FOV\" do jogo em 0%.\n- Op\u00e7\u00f5es que ainda n\u00e3o existem em uma vers\u00e3o n\u00e3o aparecem mais no menu dela.\n- Vers\u00e3o instalada pela primeira vez abre direto no Blue Rose, sem a tela do narrador e sem as dicas de iniciante.\n- Instalar uma vers\u00e3o do zero n\u00e3o falha mais quando a lista de sons do jogo tem arquivos repetidos.\n",
  "jars": {
   "bluerose-client.jar": {
-   "sha1": "c8413d7a79669292282e57d149659a31206294d7",
-   "size": 1935202,
-   "build": 1798035995
+   "sha1": "7481a7935143fd47c8669c1831f81298c41bbdf6",
+   "size": 1981932,
+   "build": 1798059953
   },
   "bluerose-fabric-1.14.4.jar": {
-   "sha1": "72e98e57ed8eecc7e8787e6df7897950fabd9d70",
-   "size": 2013296,
-   "build": 1798035995
+   "sha1": "3d58e8a7b04c62fc1db6243a306ed455929f5f1f",
+   "size": 2094842,
+   "build": 1798059953
   },
   "bluerose-fabric-1.15.2.jar": {
-   "sha1": "5dafa416eb5da551c6926a958c3b4ca08036b765",
-   "size": 2014898,
-   "build": 1798035995
+   "sha1": "c196452fce87169a88b573564da6033156063600",
+   "size": 2097124,
+   "build": 1798059953
   },
   "bluerose-fabric-1.16.5.jar": {
-   "sha1": "3400098c5070d70e6f43169b149133b1ca346f51",
-   "size": 2021358,
-   "build": 1798035995
+   "sha1": "cff29644b201003b3334edefc01b58f3118e9092",
+   "size": 2103696,
+   "build": 1798059953
   },
   "bluerose-fabric-1.17.1.jar": {
-   "sha1": "85424deb7cdef3eda2395c09cbca7b5281b5e7b7",
-   "size": 2027373,
-   "build": 1798035995
+   "sha1": "e587d85340dc71dbda08767d30ba55f6c82f825f",
+   "size": 2110353,
+   "build": 1798059953
   },
   "bluerose-fabric-1.18.2.jar": {
-   "sha1": "b98202129cc2dd739fcdc169a2d99ff4903d5f13",
-   "size": 2027474,
-   "build": 1798035995
+   "sha1": "ad87a526cff3c77a96faada52fcb6859d0e98b76",
+   "size": 2110443,
+   "build": 1798059953
   },
   "bluerose-fabric-1.19.4.jar": {
-   "sha1": "97ba138fae544ee5636b44905cba64a980bd58c9",
-   "size": 2026661,
-   "build": 1798035995
+   "sha1": "77097b1fcc2bf6a454219972f05e776bc3b29e35",
+   "size": 2110318,
+   "build": 1798059953
   },
   "bluerose-fabric-1.20.1.jar": {
-   "sha1": "ec6f7604e73edcc4584b2e5e2bef452f80da80f9",
-   "size": 2025879,
-   "build": 1798035995
+   "sha1": "a3849e0cda447076db1a93a6ae3163665d0c199d",
+   "size": 2109540,
+   "build": 1798059953
   },
   "bluerose-fabric-1.20.6.jar": {
-   "sha1": "8ce1b84e85d973500853266113916fd47b410148",
-   "size": 2024807,
-   "build": 1798035995
+   "sha1": "5c5ae39b0f8ea92ca0ebd001b304595e9b671a49",
+   "size": 2108861,
+   "build": 1798059953
   },
   "bluerose-fabric-1.21.1.jar": {
-   "sha1": "d6b6c23c77d3b4d45cc1437931ff23a33f7231ce",
-   "size": 2024838,
-   "build": 1798035995
+   "sha1": "63d9e75b44b83d4b527cff6bb2cecd23ec936ad2",
+   "size": 2108869,
+   "build": 1798059953
   },
   "bluerose-fabric-1.21.11.jar": {
-   "sha1": "da335357588d87de48c95bfbe74df8da1bc69742",
-   "size": 2024062,
-   "build": 1798035995
+   "sha1": "b700ab6623f9adc0090ea115dfb9d16ddd42bfb9",
+   "size": 2142754,
+   "build": 1798059953
   },
   "bluerose-fabric-1.21.4.jar": {
-   "sha1": "612f57cd2cea54aad43e9d594b11dbf6d0b576df",
-   "size": 2024744,
-   "build": 1798035995
+   "sha1": "192cbec059fd465d1f862f88c3054bb0a980961a",
+   "size": 2108699,
+   "build": 1798059953
   },
   "bluerose-fabric-1.21.8.jar": {
-   "sha1": "601952109ff3266fd5ca15929de0efd784f66568",
-   "size": 2024675,
-   "build": 1798035995
+   "sha1": "16bcbf69220bf2d1abe47a670827e02af3003519",
+   "size": 2108812,
+   "build": 1798059953
   },
   "bluerose-fabric-26.1.2.jar": {
-   "sha1": "76ca3b65c5c06590ef48abf9318e5e604ae857a0",
-   "size": 2023902,
-   "build": 1798035995
+   "sha1": "bf2162db77228d503e21bc986782cf6f393a00b6",
+   "size": 2142504,
+   "build": 1798059953
   },
   "bluerose-fabric-26.2.jar": {
-   "sha1": "215dc9c56de6e427d0b9a11147d0492e42a78529",
-   "size": 2024568,
-   "build": 1798035995
+   "sha1": "1fc1c9e24e56148bda696ec4d06fbf87ccaafab3",
+   "size": 2143157,
+   "build": 1798059953
   },
   "bluerose-fabric-26.3.jar": {
-   "sha1": "af76b54fb53fb14649ecd89cf279cd318a830bb1",
-   "size": 2025245,
-   "build": 1798035995
+   "sha1": "0f61b93126af6e93061786fda519bbf7a4651b1a",
+   "size": 2143940,
+   "build": 1798059953
   },
   "bluerose-fabric-26.4.jar": {
-   "sha1": "30edfd8f2603e4fab6ed7632af0bb2e4e641c020",
-   "size": 2027068,
-   "build": 1798035995
+   "sha1": "9b01c3de7f33b2b2677bb23f477e02222d2f3d71",
+   "size": 2144911,
+   "build": 1798059953
   },
   "bluerose-ornithe-1.10.2.jar": {
-   "sha1": "e230d7d14e09dd7151e9629a3907418bc7473ef6",
-   "size": 2006393,
-   "build": 1798035995
+   "sha1": "e9ce5a966da9506cf9a08bf130fd6b7f76783940",
+   "size": 2089563,
+   "build": 1798059953
   },
   "bluerose-ornithe-1.11.2.jar": {
-   "sha1": "b1d2a93272003835ddfa96a99117a5b1ad81907d",
-   "size": 2007637,
-   "build": 1798035995
+   "sha1": "6f6a3e03232b580d69ca8037bc3f50ab6c89ab7f",
+   "size": 2090762,
+   "build": 1798059953
   },
   "bluerose-ornithe-1.12.2.jar": {
-   "sha1": "fdaf0a3c682d619eb8d825ba743270f56e051038",
-   "size": 2008762,
-   "build": 1798035995
+   "sha1": "03e89b7e1cf6435367b4e4af01829f3a9017d076",
+   "size": 2091911,
+   "build": 1798059953
   },
   "bluerose-ornithe-1.13.2.jar": {
-   "sha1": "adc50e873091fbbc443b15e952767daa09b40ad1",
-   "size": 2011731,
-   "build": 1798035995
+   "sha1": "9b3fecc05ab22113cfa0a70f4a4a33ec4a1f1d44",
+   "size": 2094566,
+   "build": 1798059953
   },
   "bluerose-ornithe-1.8.9.jar": {
-   "sha1": "80a5ef217c7f8ac62051b33d53cdd398a993f96f",
-   "size": 2003048,
-   "build": 1798035995
+   "sha1": "3290264257f9487b77f72d4271bd2d4823717498",
+   "size": 2086058,
+   "build": 1798059953
   },
   "bluerose-ornithe-1.9.4.jar": {
-   "sha1": "b44919434c067627ba02f405a01758ce1eb9f458",
-   "size": 2006421,
-   "build": 1798035995
+   "sha1": "e56758de582eb29d31ede71213a6fdae32499fce",
+   "size": 2089585,
+   "build": 1798059953
   }
  }
 }
