@@ -1,0 +1,62 @@
+# Publica a Release do Blue Rose Launcher sozinho.
+#
+# Só roda quando chega o branch "publicar", que traz a versão, as novidades e o instalador em partes
+# (o GitHub não aceita arquivo de mais de 100 MB num push). No fim, o branch é apagado.
+# Para desligar a automação, basta apagar este arquivo.
+name: Publicar release
+
+on:
+  push:
+    branches: [publicar]
+
+# só o necessário: criar a Release e apagar o branch temporário
+permissions:
+  contents: write
+
+concurrency: publicar
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Baixar as partes
+        run: git clone --quiet --depth 1 --branch publicar "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" .
+
+      - name: Juntar e conferir o instalador
+        working-directory: release
+        run: |
+          erro() { echo "::error::$1"; exit 1; }
+          v=$(tr -d '[:space:]' < versao.txt)
+          [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || erro "versão inválida: $v"
+          if gh release view "v$v" > /dev/null 2>&1; then erro "a release v$v já existe (publicada ou em rascunho)"; fi
+          ultima=$(gh release view --json tagName --jq .tagName 2> /dev/null || true)
+          maior=$(printf '%s\n%s\n' "${ultima#v}" "$v" | sort -V | tail -n 1)
+          [ "$maior" = "$v" ] || erro "a versão $v é menor que a atual (${ultima#v})"
+          cat parte-* > "Blue.Rose.Setup.$v.exe"
+          echo "$(tr -d '[:space:]' < sha256.txt)  Blue.Rose.Setup.$v.exe" | sha256sum --check
+          echo "VERSAO=$v" >> "$GITHUB_ENV"
+
+      # primeiro como rascunho: ninguém recebe a atualização antes de o instalador estar lá, inteiro
+      - name: Publicar
+        working-directory: release
+        run: |
+          f="Blue.Rose.Setup.$VERSAO.exe"
+          gh release create "v$VERSAO" "$f" --draft --target main --title "Blue Rose Launcher $VERSAO" --notes-file notas.md
+          mkdir conferir
+          gh release download "v$VERSAO" --pattern "$f" --dir conferir
+          cmp "$f" "conferir/$f"
+          gh release edit "v$VERSAO" --draft=false --latest
+
+      - name: Apagar o branch temporário
+        run: |
+          for b in publicar publicar-partes; do
+            gh api --method DELETE "repos/$GH_REPO/git/refs/heads/$b" || true
+          done
