@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": "2.6",
- "notes": "### Forge e NeoForge\n- O Blue Rose agora existe tamb\u00e9m para **Forge** (da 1.8.9 \u00e0 26.4) e **NeoForge** (da 1.20.1 \u00e0 26.4), com os mesmos m\u00f3dulos. Precisa do launcher 1.8.0.\n\n### Menus\n- O menu de pausa e o menu principal ganharam um bot\u00e3o para a **lista de mods do Forge, do NeoForge ou do Mod Menu**. \u00c9 l\u00e1 que se configuram os outros mods. Antes, com os menus do Blue Rose ligados, n\u00e3o tinha como abrir.\n\n### Sons\n- Na 1.8.9 Blue Rose 2, os avisos sonoros do client e o clique dos menus estavam mudos. Agora tocam.\n- Da 1.9.4 \u00e0 1.12.2, faltavam os sons de recarga pronta e os alertas do Bed Wars. Agora tocam.\n\n### Tela\n- Da 1.14.4 \u00e0 1.16.5, o Keystrokes mostrava as letras das teclas em min\u00fasculas. Agora \u00e9 W A S D em todas.\n",
+ "version": "2.6.1",
+ "notes": "### Block Overlay\n- Na 1.21.11 e nas 26.x, o contorno ficava **preso no \u00faltimo bloco** quando voc\u00ea tirava a mira dele, para o c\u00e9u, para longe ou para um jogador. Agora some na hora.\n- Com o F1, o contorno tamb\u00e9m some, como no jogo normal. Para ele continuar aparecendo, desligue **Esconder no F1** nos ajustes do Block Overlay.\n\n### Hitboxes\n- Da 1.8.9 (Blue Rose 2) \u00e0 1.14.4, as caixas apareciam **atrav\u00e9s das paredes**, o que \u00e9 proibido em servidores como o Hypixel. Agora s\u00f3 aparecem quando d\u00e1 para ver o jogador. O Block Overlay tinha o mesmo defeito.\n",
  "jars": {
   "bluerose-client.jar": {
    "sha1": "3ad4bacecd3ba44b84b495def857ab25ee494fa2",
@@ -9,114 +9,114 @@
    "build": 1798112983
   },
   "bluerose-fabric-1.14.4.jar": {
-   "sha1": "68a22b6edcccb910ab4bf4a30028e578c113ca69",
-   "size": 2121829,
-   "build": 1798315544
+   "sha1": "3da81180587f94d11f11bb7eed2d1b3a766355c6",
+   "size": 2124442,
+   "build": 1798492501
   },
   "bluerose-fabric-1.15.2.jar": {
-   "sha1": "8198f7ec1cd0e4b6460ccc6bdffd65285e5e57cf",
-   "size": 2124366,
-   "build": 1798315544
+   "sha1": "bcf84accc7827236a4e8186ea71506bf03c571ef",
+   "size": 2126980,
+   "build": 1798492501
   },
   "bluerose-fabric-1.16.5.jar": {
-   "sha1": "737074e14c180050381f7176fc015a45b61d1594",
-   "size": 2131536,
-   "build": 1798315544
+   "sha1": "62d14c344cd98f6f19e57882015f779f78b3b100",
+   "size": 2134173,
+   "build": 1798492501
   },
   "bluerose-fabric-1.17.1.jar": {
-   "sha1": "def9fc179289bc73e6d153fb6d1d8df4f1fdc6cc",
-   "size": 2138473,
-   "build": 1798315544
+   "sha1": "b3710ab35bc413fca5dc0653952d71d89462d98d",
+   "size": 2141165,
+   "build": 1798492501
   },
   "bluerose-fabric-1.18.2.jar": {
-   "sha1": "1c5a5ecffb5aba9928a08db0a57db9353b72ae62",
-   "size": 2138538,
-   "build": 1798315544
+   "sha1": "a7c17514b336097ee5c1a9bb480770c7eb32396b",
+   "size": 2141239,
+   "build": 1798492501
   },
   "bluerose-fabric-1.19.4.jar": {
-   "sha1": "f45d7a3241a1a80f2c66b0f15a27dcd1a455f81a",
-   "size": 2139665,
-   "build": 1798315544
+   "sha1": "9d810ab6a03fd0c2a7e978fa57ea0b15b94aa2e1",
+   "size": 2142370,
+   "build": 1798492501
   },
   "bluerose-fabric-1.20.1.jar": {
-   "sha1": "54ed9669df7d4d25956ba40e5b8bc651cc07ee0b",
-   "size": 2137744,
-   "build": 1798315544
+   "sha1": "f37d9ec5fd3421ae78fdc1becd129691e8ad657e",
+   "size": 2140443,
+   "build": 1798492501
   },
   "bluerose-fabric-1.20.6.jar": {
-   "sha1": "65ccb50ae346a7dfcee2589674ddd52cd051d7f3",
-   "size": 2135305,
-   "build": 1798315544
+   "sha1": "c701d5036ab9b1ba1b6df5af3157f84bdcafafa6",
+   "size": 2138001,
+   "build": 1798492501
   },
   "bluerose-fabric-1.21.1.jar": {
-   "sha1": "d5a50e7f509afcda5f1dc6fcd39a6aaf01f99710",
-   "size": 2135742,
-   "build": 1798315544
+   "sha1": "1d404ab0c9fa03514062aa559bbeb04e2ac47094",
+   "size": 2138443,
+   "build": 1798492501
   },
   "bluerose-fabric-1.21.11.jar": {
-   "sha1": "d1e86505fe3610af6935dac224e35e078bafdd89",
-   "size": 2169154,
-   "build": 1798315544
+   "sha1": "e9970d58ee87f8d56228717c5208d5579748193a",
+   "size": 2172109,
+   "build": 1798492501
   },
   "bluerose-fabric-1.21.4.jar": {
-   "sha1": "4e515ed300e5d2989d0396b5d80beec6167fc2fe",
-   "size": 2135037,
-   "build": 1798315544
+   "sha1": "9bddaf09a5abf514cdb62db1e71fdad41da1345b",
+   "size": 2137737,
+   "build": 1798492501
   },
   "bluerose-fabric-1.21.8.jar": {
-   "sha1": "5ceb1f9882c6096b143aab0be4c6939e0f70ce87",
-   "size": 2136052,
-   "build": 1798315544
+   "sha1": "881187abe906c1864f6ee58c53f6a98b85000ee9",
+   "size": 2138749,
+   "build": 1798492501
   },
   "bluerose-fabric-26.1.2.jar": {
-   "sha1": "c32b7001ff80e5a2da59ec5e6c5c76298029e792",
-   "size": 2169409,
-   "build": 1798315544
+   "sha1": "1164c28e7162480df2aa0bb5f740c0e41145d6ec",
+   "size": 2172277,
+   "build": 1798492501
   },
   "bluerose-fabric-26.2.jar": {
-   "sha1": "0dc30250beb75163a55de8247e7c56caac85f9a1",
-   "size": 2170055,
-   "build": 1798315544
+   "sha1": "981ffdc0a9f906a5528039cb0f90e93cefa86b11",
+   "size": 2172922,
+   "build": 1798492501
   },
   "bluerose-fabric-26.3.jar": {
-   "sha1": "bb04c133a604d5cf5ff3cd6ffd0404d5314562ab",
-   "size": 2170838,
-   "build": 1798315544
+   "sha1": "b3a8905006eb214f6eefbe2584da944f78aeb764",
+   "size": 2173701,
+   "build": 1798492501
   },
   "bluerose-fabric-26.4.jar": {
-   "sha1": "188425d2f34ba0e7cf502267189c5d368d56f772",
-   "size": 2171821,
-   "build": 1798315544
+   "sha1": "91f230b6b2dda3b4575d48419f8d6020985346b7",
+   "size": 2174694,
+   "build": 1798492501
   },
   "bluerose-ornithe-1.10.2.jar": {
-   "sha1": "122823a0c8a1cb084bc596a7f388949901bd1bfe",
-   "size": 2117423,
-   "build": 1798315544
+   "sha1": "1532ff78e5dc1972611f57065c64e1b6a658cf9d",
+   "size": 2120073,
+   "build": 1798492501
   },
   "bluerose-ornithe-1.11.2.jar": {
-   "sha1": "d527a60045bbdb6e8c0620743d580ae3560d2bd9",
-   "size": 2118636,
-   "build": 1798315544
+   "sha1": "0d71fb6197213cb49e4508e4f2c488ee5bcbef42",
+   "size": 2121298,
+   "build": 1798492501
   },
   "bluerose-ornithe-1.12.2.jar": {
-   "sha1": "933b3743f4048365be442376661ac8f0d428dba5",
-   "size": 2119785,
-   "build": 1798315544
+   "sha1": "64bbea8e27810342735ec1b4f369833e554cd5be",
+   "size": 2122447,
+   "build": 1798492501
   },
   "bluerose-ornithe-1.13.2.jar": {
-   "sha1": "1e5f61d9bda3728c4c5426c446d3ff1036a2a73e",
-   "size": 2122269,
-   "build": 1798315544
+   "sha1": "b991680b81e39ee87fdc27bdf09b60db1f4f2cb5",
+   "size": 2124905,
+   "build": 1798492501
   },
   "bluerose-ornithe-1.8.9.jar": {
-   "sha1": "aa079782cff646d1994e3468661350a8f7789ebe",
-   "size": 2115982,
-   "build": 1798315544
+   "sha1": "14616b8b8863cf87d24f6dcd7c8a9b7e2c34c359",
+   "size": 2118641,
+   "build": 1798492501
   },
   "bluerose-ornithe-1.9.4.jar": {
-   "sha1": "138be61384623d7546549c1d842d754233ddd71c",
-   "size": 2117444,
-   "build": 1798315544
+   "sha1": "79b9ec0dab51af760040239670273eb651b35a45",
+   "size": 2120102,
+   "build": 1798492501
   }
  },
  "forge": {
@@ -126,114 +126,114 @@
    "build": 1798315544
   },
   "bluerose-forge-1.10.2.jar": {
-   "sha1": "fa842893cd6f07c3a23eb6cf895bf4a07b42a0f0",
-   "size": 542087,
-   "build": 1798315544
+   "sha1": "d40d93fe850902236f711cff547809fa74ca687d",
+   "size": 544741,
+   "build": 1798492501
   },
   "bluerose-forge-1.11.2.jar": {
-   "sha1": "d003ebdae711b1d21a783675bb248cafd52b10f8",
-   "size": 543318,
-   "build": 1798315544
+   "sha1": "8fc34aecf5c698c3123b088c984511de15927fbc",
+   "size": 545968,
+   "build": 1798492501
   },
   "bluerose-forge-1.12.2.jar": {
-   "sha1": "b0c73d32728b554cc3d64ccc12df25b03914ceea",
-   "size": 544457,
-   "build": 1798315544
+   "sha1": "bc4ec965e02beb2b8901f32804c3556865e31bc4",
+   "size": 547103,
+   "build": 1798492501
   },
   "bluerose-forge-1.13.2.jar": {
-   "sha1": "9673db13ba3592ed69f015c4ec70fb7b93c40ab4",
-   "size": 1259243,
-   "build": 1798315544
+   "sha1": "fc04544fc79b4a794e3f264e5d5899067ddaf38f",
+   "size": 1261895,
+   "build": 1798492501
   },
   "bluerose-forge-1.14.4.jar": {
-   "sha1": "6460048d1d1cfdf1a9334f418425e017b53f0bb5",
-   "size": 1262638,
-   "build": 1798315544
+   "sha1": "306ff3f07a8442dab2b498e206c0bcfa90b4305c",
+   "size": 1265248,
+   "build": 1798492501
   },
   "bluerose-forge-1.15.2.jar": {
-   "sha1": "573bc7c7b8cf96859ec15f40ccfbaa906e1bd92d",
-   "size": 1265475,
-   "build": 1798315544
+   "sha1": "42f4d564e0f34ed780b0750f8e8695861f9dce29",
+   "size": 1268112,
+   "build": 1798492501
   },
   "bluerose-forge-1.16.5.jar": {
-   "sha1": "6447c2aa27c2772cb432d94b5e73466d41aedeab",
-   "size": 1273306,
-   "build": 1798315544
+   "sha1": "eb0ee0603162c6d8288adfedfc78ffed6669e28d",
+   "size": 1275942,
+   "build": 1798492501
   },
   "bluerose-forge-1.17.1.jar": {
-   "sha1": "1dbe82f4e72f863b2f846950bfafc1b4f5d44bb6",
-   "size": 1279054,
-   "build": 1798315544
+   "sha1": "62298246b7f4102af8a13ffad4b5e9093392e162",
+   "size": 1281747,
+   "build": 1798492501
   },
   "bluerose-forge-1.18.2.jar": {
-   "sha1": "e711482aeac34861b36d1b9a505d822e5c1a2de4",
-   "size": 1279114,
-   "build": 1798315544
+   "sha1": "1a7968d2df7631d183433f07b3942b5277068392",
+   "size": 1281806,
+   "build": 1798492501
   },
   "bluerose-forge-1.19.4.jar": {
-   "sha1": "455b100ca4175c387fa2e151b30e303a6a71c98e",
-   "size": 1280225,
-   "build": 1798315544
+   "sha1": "57f70956253ba3ffd96b64cddae3edbed054914e",
+   "size": 1282921,
+   "build": 1798492501
   },
   "bluerose-forge-1.20.1.jar": {
-   "sha1": "ee60a0f001fe8daa4e24fa7a65504e85537bdfbd",
-   "size": 1278064,
-   "build": 1798315544
+   "sha1": "1b230ac7d4cbadc6477cae8875c9d1b4813cfe1e",
+   "size": 1280758,
+   "build": 1798492501
   },
   "bluerose-forge-1.20.6.jar": {
-   "sha1": "0afcd4726c5dae4033ffc4f9a1dd31db265f69dd",
-   "size": 1276055,
-   "build": 1798315544
+   "sha1": "04b5e32e81c867b4dd9ca04eff79c393339da9c2",
+   "size": 1278757,
+   "build": 1798492501
   },
   "bluerose-forge-1.21.1.jar": {
-   "sha1": "0bdcb2ec2c525a753e48747927c4e568b0c64536",
-   "size": 1276539,
-   "build": 1798315544
+   "sha1": "509bd7643475a848612c1efe864823c9bb730878",
+   "size": 1279247,
+   "build": 1798492501
   },
   "bluerose-forge-1.21.11.jar": {
-   "sha1": "e1d442ff3a2b317397e91b9c389ccd8667460daf",
-   "size": 597437,
-   "build": 1798315544
+   "sha1": "5a8036fa8a7e1f51ae49f9290f1a9386e5b7d416",
+   "size": 600393,
+   "build": 1798492501
   },
   "bluerose-forge-1.21.4.jar": {
-   "sha1": "1d4fb992e50156747c8e21e52a5f0d96ce7650cc",
-   "size": 1275780,
-   "build": 1798315544
+   "sha1": "53cc7a5a1917245192d75bd99413c0c99959db72",
+   "size": 1278488,
+   "build": 1798492501
   },
   "bluerose-forge-1.21.8.jar": {
-   "sha1": "517ac6920442f28028380ee43e0afe61d8f2e4b3",
-   "size": 1276898,
-   "build": 1798315544
+   "sha1": "e7b32ccbfb9d2e07ec2aec91e8aceb99437c4728",
+   "size": 1279589,
+   "build": 1798492501
   },
   "bluerose-forge-1.8.9.jar": {
-   "sha1": "0391b798da3fff0a6b98a4e60a5e52d2be5bc02e",
-   "size": 540637,
-   "build": 1798315544
+   "sha1": "0c3d2fec1c544afca0457b5cd7051644aad25492",
+   "size": 543296,
+   "build": 1798492501
   },
   "bluerose-forge-1.9.4.jar": {
-   "sha1": "84220c9e3aa5a8637868c654774d9f8a274e7f26",
-   "size": 542104,
-   "build": 1798315544
+   "sha1": "e49d58b407dd8b68aa846aefa98f79572e094430",
+   "size": 544760,
+   "build": 1798492501
   },
   "bluerose-forge-26.1.2.jar": {
-   "sha1": "673a8722aae01a60882f74e4cdc8f34c395162f5",
-   "size": 594230,
-   "build": 1798315544
+   "sha1": "4af44be76eeb1527a901e4a60f36369eade87f58",
+   "size": 597098,
+   "build": 1798492501
   },
   "bluerose-forge-26.2.jar": {
-   "sha1": "3d332f5ff30649fda0171ad427475c402a386bda",
-   "size": 594856,
-   "build": 1798315544
+   "sha1": "60376bfdc7d0417948a94694aafc21d10823c3a2",
+   "size": 597724,
+   "build": 1798492501
   },
   "bluerose-forge-26.3.jar": {
-   "sha1": "96fb981a39af28e57c512ab276c97c9e1a4e1081",
-   "size": 595640,
-   "build": 1798315544
+   "sha1": "c0b028bfe7ec6a7581f86cfafc68474dd550d840",
+   "size": 598502,
+   "build": 1798492501
   },
   "bluerose-forge-26.4.jar": {
-   "sha1": "93dadcd0174e13edbe424c8f592adf94b2960e37",
-   "size": 596605,
-   "build": 1798315544
+   "sha1": "7350a6f660a22148d4bfdaf5ae527e60e76a8478",
+   "size": 599477,
+   "build": 1798492501
   }
  }
 }
